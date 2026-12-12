@@ -1,6 +1,6 @@
 # IPT 2 Week 3 Lab: Mini User Directory from a Public API
 
-**Name:** Lemron Dawagan  
+**Name:** jenny lyca Dawagan  
 **Section:** BSIT 3B  
 **Course:** Integrative Programming and Technologies 2  
 **School:** St. Louis College of Bulanao
